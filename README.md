@@ -5,13 +5,8 @@ A modern, responsive, and interactive personal portfolio website built using HTM
 
 ## 🌐 Live Demo
 
-[View Portfolio](#)
+🔗 [View Portfolio](https://rahuljaiswal.github.io/portfolio/)
 
-> Replace the link above with your deployed portfolio URL.
-
----
-
-## 📸 Preview
 
 ### Home Section
 - Responsive navigation bar
